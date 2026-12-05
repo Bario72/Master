@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Alan adı derleme sırasında otomatik doldurulur (site-url-plugin.js) -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>__SITE_URL__/</loc><priority>1.0</priority></url>
+  <url><loc>__SITE_URL__/hizmetler</loc><priority>0.9</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/hali-yikama</loc><priority>0.9</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/koltuk-yikama</loc><priority>0.9</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/arac-koltugu-yikama</loc><priority>0.8</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/yatak-yikama</loc><priority>0.8</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/battaniye-yorgan-yikama</loc><priority>0.8</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/zebra-stor-perde-yikama</loc><priority>0.8</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/kombi-petek-temizligi</loc><priority>0.8</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/klima-temizligi</loc><priority>0.8</priority></url>
+  <url><loc>__SITE_URL__/hizmetler/ev-temizligi</loc><priority>0.8</priority></url>
+  <url><loc>__SITE_URL__/hakkimizda</loc><priority>0.6</priority></url>
+  <url><loc>__SITE_URL__/iletisim</loc><priority>0.8</priority></url>
+</urlset>

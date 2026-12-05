@@ -1,0 +1,21 @@
+# Netlify ayarları — Master Halı&Koltuk Yıkama
+# Git ile bağlarsanız Netlify bu dosyayı okur ve siteyi kendisi derler.
+
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# React Router: /hizmetler, /iletisim gibi adresler yenilendiğinde 404 vermesin
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+# Derlenmiş JS/CSS dosyaları adlarında hash taşır; uzun süre önbelleğe alınabilir
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
